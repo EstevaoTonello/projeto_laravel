@@ -36,7 +36,11 @@
                                 <a href="{{ route('desenvolvedoras.show', $desenvolvedora) }}">Ver</a>
                                 <a href="{{ route('desenvolvedoras.edit', $desenvolvedora) }}">Editar</a>
                                 <form action="{{ route('desenvolvedoras.destroy', $desenvolvedora) }}" method="POST"
+<<<<<<< HEAD
                                       data-confirm="Deseja excluir esta desenvolvedora? Os jogos dela também serão excluídos.">
+=======
+                                      onsubmit="return confirm('Deseja excluir esta desenvolvedora? Os jogos dela também serão excluídos.')">
+>>>>>>> 1f2f847355d794c19fe9d7b5d0bd7830601f6169
                                     @csrf
                                     @method('DELETE')
                                     <button type="submit">Excluir</button>

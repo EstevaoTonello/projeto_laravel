@@ -34,7 +34,11 @@
                                 <a href="{{ route('categorias.show', $categoria) }}">Ver</a>
                                 <a href="{{ route('categorias.edit', $categoria) }}">Editar</a>
                                 <form action="{{ route('categorias.destroy', $categoria) }}" method="POST"
+<<<<<<< HEAD
                                       data-confirm="Deseja excluir esta categoria?">
+=======
+                                      onsubmit="return confirm('Deseja excluir esta categoria?')">
+>>>>>>> 1f2f847355d794c19fe9d7b5d0bd7830601f6169
                                     @csrf
                                     @method('DELETE')
                                     <button type="submit">Excluir</button>

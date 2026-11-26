@@ -42,7 +42,11 @@
                                 <a href="{{ route('jogos.show', $jogo) }}">Ver</a>
                                 <a href="{{ route('jogos.edit', $jogo) }}">Editar</a>
                                 <form action="{{ route('jogos.destroy', $jogo) }}" method="POST"
+<<<<<<< HEAD
                                       data-confirm="Deseja excluir este jogo?">
+=======
+                                      onsubmit="return confirm('Deseja excluir este jogo?')">
+>>>>>>> 1f2f847355d794c19fe9d7b5d0bd7830601f6169
                                     @csrf
                                     @method('DELETE')
                                     <button type="submit">Excluir</button>

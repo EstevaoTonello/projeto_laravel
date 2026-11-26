@@ -110,10 +110,13 @@
             </flux:toast.group>
         @endpersist
 
+<<<<<<< HEAD
         @if (session('sucesso'))
             <div id="flash-sucesso" data-mensagem="{{ session('sucesso') }}" hidden></div>
         @endif
 
+=======
+>>>>>>> 1f2f847355d794c19fe9d7b5d0bd7830601f6169
         @fluxScripts
     </body>
 </html>

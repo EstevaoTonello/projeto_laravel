@@ -34,7 +34,11 @@
                                 <a href="{{ route('plataformas.show', $plataforma) }}">Ver</a>
                                 <a href="{{ route('plataformas.edit', $plataforma) }}">Editar</a>
                                 <form action="{{ route('plataformas.destroy', $plataforma) }}" method="POST"
+<<<<<<< HEAD
                                       data-confirm="Deseja excluir esta plataforma? Os jogos dela também serão excluídos.">
+=======
+                                      onsubmit="return confirm('Deseja excluir esta plataforma? Os jogos dela também serão excluídos.')">
+>>>>>>> 1f2f847355d794c19fe9d7b5d0bd7830601f6169
                                     @csrf
                                     @method('DELETE')
                                     <button type="submit">Excluir</button>
